@@ -59,7 +59,7 @@ function change(action, focusId, message, snapshot) {
   if (message === 'Deleted' || message === 'Completed') {
     status.textContent=message; document.querySelector('#feedback').hidden=false;
     clearTimeout(feedbackTimer);
-    feedbackTimer=setTimeout(()=>{document.querySelector('#feedback').hidden=true;},6500);
+    feedbackTimer=setTimeout(()=>{document.querySelector('#feedback').hidden=true;},2500);
   }
 }
 function undo() {

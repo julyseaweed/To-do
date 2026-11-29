@@ -74,7 +74,7 @@ namespace Shike {
                 catch (UnauthorizedAccessException) { Notify("Cannot read the list. Check the folder permissions.", false, true); }
             };
             watcher.Start();
-            toastTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(6) };
+            toastTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(2.5) };
             toastTimer.Tick += delegate { toastTimer.Stop(); toast.Visibility = Visibility.Collapsed; };
             contrastTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(800) };
             contrastTimer.Tick += delegate {
